@@ -26,4 +26,4 @@ This is metadata, never remote executable code. The checker bounds requests to t
 
 A pending Chrome update is applied only after the capture mutation queue, active-capture check, and browser extension-context check permit it. Failed checks defer installation. The checker never triggers a reload from an editor or interrupts an export. Managed installations remain subject to administrator policy.
 
-Node maintainer tooling now requires 24.22.3+ or 26.13.1+ within those major lines for the 11 November 2026 security release. The CI runtime is pinned to 24.22.3. This changes development/build tooling only; existing extension ZIPs are unchanged.
+Node maintainer tooling now requires 24.24.0+ or 26.15.0+ within those major lines for the 9 December 2026 security release. The CI runtime is pinned to 24.24.0. This changes development/build tooling only; existing extension ZIPs are unchanged.
